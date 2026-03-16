@@ -1,12 +1,11 @@
-# normal-digital-clock
-# ⏰ Digital Clock (Python)
+## ⏰ Digital Clock (Python):
 
 A simple Digital Clock built using Python that displays the current time 
 in real-time inside the terminal.
 
 ---
 
-## 🚀 About The Project
+## 🚀 About The Project:
 
 This project shows a live updating digital clock using Python's built-in 
 `time` module.
@@ -23,14 +22,14 @@ This project helps beginners understand:
 
 ---
 
-## 🛠️ Technologies Used
+## 🛠️ Technologies Used:
 
 - Python 3
 - time module
 
 ---
 
-## ▶️ How It Works
+## ▶️ How It Works:
 
 - The program fetches the current system time.
 - It updates every second.
@@ -42,7 +41,7 @@ The clock runs continuously until you stop it manually.
 
 ---
 
-## ▶️ How To Run
+## ▶️ How To Run:
 
 1. Make sure Python is installed.
 2. Open terminal in the project folder.
@@ -53,5 +52,7 @@ python dig_clock.py
 
 ---
 
-##👩‍💻Author:
+## 👩‍💻Author:
 Nikita Jadhav
+
+---
