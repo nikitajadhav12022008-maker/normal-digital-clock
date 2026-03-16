@@ -1,4 +1,4 @@
-# Python based a normal digital clock:
+#Python based a normal digital clock
 ##importing time
 import time
 ##running loop
