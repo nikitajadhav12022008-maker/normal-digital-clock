@@ -1,7 +1,7 @@
-#python based a normal digital clock:
+#Python based a normal digital clock:
 ##importing time
 import time
-##running loop:
+##running loop
 while True:
     #defining current time
     current_time = time.strftime("%H:%M:%S")
