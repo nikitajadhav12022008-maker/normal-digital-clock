@@ -33,8 +33,7 @@ This project helps beginners understand:
 
 - The program fetches the current system time.
 - It updates every second.
-- The time is displayed in the format:
-- 14:35:07
+- The time is displayed in the format:14:35:07
 
 The clock runs continuously until you stop it manually.
 
